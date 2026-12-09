@@ -15,3 +15,7 @@ Report precision, recall, F1, and false positives on benign samples. Split by so
 ## Project status
 
 The existing notebook is an exploratory prototype. This repository documents the project scope. No benchmark score is claimed.
+
+## Run the notebook
+
+Open [prompt-injection-analysis.ipynb](prompt-injection-analysis.ipynb) in Jupyter with pandas and Matplotlib installed. Place a CSV named `prompts.csv` beside the notebook with columns `text`, `label`, `category`, `source`, `complexity`, and `target_goal`. Use `injection` for the positive label. The repository includes the exploratory notebook. Provide a dataset you have permission to use.
